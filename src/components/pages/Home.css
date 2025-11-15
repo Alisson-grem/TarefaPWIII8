@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background: linear-gradient(-45deg, #7a7a7a, #fffee1, #3b3a36, #98fb98);
+    background-size: 400% 400%;
+    animation: gradientMove 30s ease infinite;
+    font-family:'Times New Roman', Times, serif;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  @keyframes gradientMove {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+  
+  .foto-canto {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    width: 400px; 
+    height: auto;
+   
+  }
+  
+  .bia {
+    position: fixed;
+    bottom: 10px;
+    left: 10px;
+    width: 300px; 
+    height: auto;
+  }
+  
+  p{
+    font-size: 1.2rem;
+    color: #f0de3f;
+    text-shadow: 1px 1px 2px #636363;
+    margin: 20px; 
+    background: rgba(230, 229, 229, 0.7);
+    padding: 15px;
+    border-radius: 10px;
+   display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+  
+  
+  h1{
+    color: #f7d43b;
+    border-radius: 9px;
+    border-color: black;
+    border-style: solid;
+    background: rgba(255, 255, 255, 0.7);
+  }
+  
+  h2{
+   color: #675e36;
+   border-style: solid;
+    border-color: black;
+    background: rgba(255, 255, 255, 0.7);
+    font-size: 16px;
+    border-radius: 10px;
+  }
