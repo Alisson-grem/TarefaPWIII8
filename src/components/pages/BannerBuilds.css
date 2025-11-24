@@ -1,0 +1,53 @@
+.banner-container {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    position: relative;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(2, 3, 3, 0.3);
+    margin: 20px auto;
+  }
+  
+  .banner-builds {
+    width: 100%;
+    height: 100%;
+    object-fit:fill;
+    animation: fade 1s ease-in-out;
+    border-radius: 15px;
+  }
+  
+  .botao-anterior, .botao-proximo {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(255, 240, 29, 0.7);
+    border: none;
+    color: rgb(255, 255, 255);
+    font-size: 2rem;
+    padding: 0 12px;
+    cursor: pointer;
+    border-radius: 50%;
+    user-select: none;
+    transition: background-color 0.3s ease;
+  }
+  
+  .botao-anterior:hover, .botao-proximo:hover {
+    background-color: rgb(255, 220, 105);
+  }
+  
+  .botao-anterior {
+    left: 10px;
+  }
+  
+  .botao-proximo {
+    right: 10px;
+  }
+  
+  @keyframes fade {
+    from {
+      opacity: 0.4;
+    }
+    to {
+      opacity: 1;
+    }
+  }
